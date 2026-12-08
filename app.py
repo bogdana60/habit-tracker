@@ -1,3 +1,4 @@
+import steamlit as st 
 habits = [
   "Study English",
   "Practice Python",
