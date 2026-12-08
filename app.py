@@ -1,4 +1,5 @@
 import steamlit as st 
+st.title(My Habit Tracker")
 habits = [
   "Study English",
   "Practice Python",
