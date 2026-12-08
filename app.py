@@ -13,12 +13,12 @@ habits = [
 completed = 0
 for habit in habits: 
     answer = st.radio(
-    "Did you complete this habit",
+    f"Did you complete this {habit}"?,
     ["Yes", "No"],
     key=habit
-    )
+  )
 
-    if answer.lower() == "yes":
+  if answer.lower() == "yes":
         completed += 1
 percentage = (completed / len(habits)) * 100
 
