@@ -1,5 +1,6 @@
-import steamlit as st 
-st.title(My Habit Tracker")
+import streamlit as st 
+st.title("My Habit Tracker")
+st.write ("Track your daily habits and see your progress")
 habits = [
   "Study English",
   "Practice Python",
@@ -10,23 +11,21 @@ habits = [
   "Study Ukrainian"
 ]
 completed = 0
-print("=====================")
-print("Habit tracker")
-print("=====================")
 for habit in habits: 
-  print("\nDid you complete:", habit, "?")
-  answer = input ("Type yes or no:")
+    answer = st.radio(
+    "Did you complete this habit",
+    ["Yes", "No"],
+    key=habit
+    )
 
-  if answer.lower() == "yes":
-    completed += 1
+    if answer.lower() == "yes":
+        completed += 1
+percentage = (completed / len(habits)) * 100
 
-    print("\n==================")
-    print("Your results")
-    print("===================")
+st.subheader("Your results")
+st.write("Completed habits:", completed)
+st.write("Total habits:", len(habits))
+st.write("Your progress:", round(percentage), "%")
+st.progress(percentage/100)
 
-    print("Completed habits:", completed)
-    print("Total habits:", len(habits))
-
-    persentage = (completed / len(habits)) * 100
-    print("Your progress:", round(persentage), "%")
-    print("====================")
+  
