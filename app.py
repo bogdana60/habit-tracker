@@ -13,7 +13,7 @@ habits = [
 completed = 0
 for habit in habits: 
     answer = st.radio(
-    f"Did you complete {habit}"?,
+    f"Did you complete {habit}?",
     ["Yes", "No"],
     key=habit
   )
