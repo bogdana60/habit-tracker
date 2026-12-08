@@ -16,9 +16,9 @@ for habit in habits:
     f"Did you complete {habit}?",
     ["Yes", "No"],
     key=habit
-  )
+    )
 
-  if answer.lower() == "yes":
+    if answer.lower() == "yes":
         completed += 1
 percentage = (completed / len(habits)) * 100
 
